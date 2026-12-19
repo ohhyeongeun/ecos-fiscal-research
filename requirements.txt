@@ -1,0 +1,3 @@
+# Runtime uses Python 3.10+ standard library only (no third-party runtime packages required).
+# Optional development/linting tool:
+# ruff>=0.6.0
